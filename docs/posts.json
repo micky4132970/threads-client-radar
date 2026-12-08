@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:51:01.468306+00:00",
+  "updated_at": "2026-12-08T02:49:02.212259+00:00",
   "source": "Threads public search page; best-effort sample only",
   "keywords": [
     "找營業員",
@@ -27,7 +27,7 @@
     },
     {
       "keyword": "開戶推薦",
-      "error": "頁面沒有可辨識的公開貼文資料。可能需要登入、頁面結構已變更，或匿名搜尋未提供結果。"
+      "error": "Threads 回應 HTTP 429；本輪停止該搜尋，不嘗試繞過限制。"
     },
     {
       "keyword": "股票開戶",
